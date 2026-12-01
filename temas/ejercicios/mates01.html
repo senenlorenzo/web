@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <!-- Juego de caracteres de casi todos los idiomas humanos (incluidos ñ, tildes ...) -->
+        <meta charset="utf-8" />
+        <!-- Escala inicial y renderizado _responsive_ por el ancho del dispositivo -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!-- Compatibilidad con Microsoft Explorer -->
+        <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+        <!-- Indéxame NO y sígueme NO -->
+        <meta name="robots" content="noIndex, noFollow" />
+        <!-- Breve descripción del sitio que se verá en los resultados de búsqueda -->
+        <meta name="description" content="Sitio web de prueba elaborado en el curso de Confección y Publicación de Páginas Web (IFCD0110). Unidad Formativa UF1303, Elaboración de hojas de estilos" />
+        <!-- Ruta al favicon -->
+        <link rel="icon" type="image/svg+xml" href="assets/svg/sncuadrado.svg" />
+
+        <!-- Utilícese una hoja de estilos Normalize -->
+        <link rel="stylesheet" href="https://necolas.github.io/normalize.css/latest/normalize.css" />
+        <!-- <link rel="stylesheet" href="assets/css/hoverCss.css" /> -->
+        <!-- hover.css de ianlunm -->
+        <!-- <link rel="stylesheet" href="https://ianlunn.github.io/Hover/css/hover.css"> -->
+        <!-- link google fonts -->
+
+        <!-- Ruta a las hojas de estilos -->
+        <link rel="stylesheet" href="../../assets/css/visibilidad.css" />
+        <link rel="stylesheet" href="../../assets/css/variables.css" />
+        <link rel="stylesheet" href="../../assets/css/carrousel.css" />
+        <link rel="stylesheet" href="../../assets/css/tipografia.css" />
+        <link rel="stylesheet" href="../../assets/css/menu.css" />
+        <link rel="stylesheet" href="../../assets/css/images.css" />
+        <link rel="stylesheet" href="../../assets/css/footer.css" />
+        <!-- <link rel="stylesheet" href="../assets/css/mario.css" /> -->
+        <!-- <link rel="stylesheet" href="../assets/css/mario-bros.css" /> -->
+        <!-- <link rel="stylesheet" href="../assets/css/mario-class.css" /> -->
+        <link rel="stylesheet" href="../../assets/css/ejercicios.css" />
+        <link rel="stylesheet" href="../../assets/css/estilos.css" />
+        <!-- <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script> -->
+        <!-- <script src="../assets/js/mario.js" defer></script> -->
+        <!-- <script src="../assets/js/mario-bros.js" defer></script> -->
+        <!-- <script src="../assets/js/mario-class.js" defer></script> -->
+        <script type="module" src="../../assets/js/ejercicios/mates.js" defer></script>
+        <!-- <script type="module" src="../../assets/js/ejercicios/mates-01.js" defer></script>
+        <script type="module" src="../../assets/js/ejercicios/mates/mates01.js" defer></script>
+        <script type="module" src="../../assets/js/ejercicios/mates/mates02.js" defer></script>
+        <script type="module" src="../../assets/js/ejercicios/mates/mates03.js" defer></script>
+        <script type="module" src="../../assets/js/ejercicios/mates/mates04.js" defer></script>
+        <script type="module" src="../../assets/js/ejercicios/mates/mates05.js" defer></script> -->
+        <script type="module" src="../../assets/js/ejercicios/strings.js"></script>
+
+        <!-- Título de la pestaña del navegador -->
+        <title>UF1303 | Ejercicios JavaScript</title>
+    </head>
+    <body class="jsMario">
+        <header id="header"></header>
+        <nav id="menu" class="principal" aria-label="Navegación principal"></nav>
+        <main class="agua">
+            <section class="marioClass">
+                <header class="img-before portada">
+                    <h2>Ejercicios JavaScript</h2>
+                </header>
+                <article class="cuestionario">
+                    <h3>Ejercicios con Calculos.js</h3>
+
+                    <section class="problema">
+                        <h4>1. Área de un círculo</h4>
+                        <p class="formula">A = π · r²</p>
+                        <p class="usa">Usa <code>potencia</code>, <code>multiplicar</code> y la constante <code>PI</code>.</p>
+                        <form id="formCirculo">
+                            <fieldset>
+                                <legend>Datos</legend>
+                                <ul class="campo">
+                                    <li>
+                                        <label for="radioCirculo">Radio</label>
+                                        <input type="number" id="radioCirculo" name="radioCirculo" min="1" step="any" required="" inputmode="decimal" />
+                                    </li>
+                                </ul>
+                            </fieldset>
+                            <p class="botones">
+                                <button type="submit">Calcular área</button>
+                                <button type="reset" class="secundario">Borrar</button>
+                            </p>
+                            <output id="mates-01" role="status"></output>
+                        </form>
+                    </section>
+                    <section class="problema">
+                        <h4>2.- Teorema de Pitágoras</h4>
+                        <p class="formula">c = √(a² + b²)</p>
+                        <p class="usa">Usa <code>potencia</code>, <code>sumar</code> y <code>raizCuadrada</code>.</p>
+                        <form id="formPitagoras">
+                            <fieldset>
+                                <legend>Datos</legend>
+                                <ul class="campo">
+                                    <li>
+                                        <label for="catetoA">Introduzca el valor del cateto A</label>
+                                        <input type="number" name="catetoA" id="catetoA" min="1" />
+                                    </li>
+                                    <li>
+                                        <label for="catetoB">Introduzca el valor del cateto B</label>
+                                        <input type="number" name="catetoB" id="catetoB" min="1" />
+                                    </li>
+                                </ul>
+                                <p class="botones">
+                                    <button type="submit">Calcular hipotenusa</button>
+                                    <button type="reset" class="secundario">Borrar</button>
+                                </p>
+                            </fieldset>
+                            <output id="mates-02"></output>
+                        </form>
+                    </section>
+                    <section class="problema">
+                        <h4>3.- Ecuacion de segundo grado</h4>
+                        <p class="formula">x = -b + √(b² - 4ac)/2a</p>
+                        <p class="usa">Usa <code>potencia</code>, <code>sumar</code>, <code>division</code> y <code>raizCuadrada</code>.</p>
+                        <form id="formEcuacionSegundoGrado">
+                            <fieldset>
+                                <legend>Datos</legend>
+                                <ul class="campo">
+                                    <li>
+                                        <label for="ecuacionA">Introduzca el valor del numero 1</label>
+                                        <input type="number" name="ecuacionA" id="ecuacionA" min="1" />
+                                    </li>
+                                    <li>
+                                        <label for="ecuacionB">Introduzca el valor del numero 2</label>
+                                        <input type="number" name="ecuacionB" id="ecuacionB" max="-1" />
+                                    </li>
+                                    <li>
+                                        <label for="ecuacionC">Introduzca el valor del numero 3</label>
+                                        <input type="number" name="ecuacionC" id="ecuacionC" min="1" />
+                                    </li>
+                                </ul>
+                                <p class="botones">
+                                    <button type="submit">Calcular ecuacion de segundo grado</button>
+                                    <button type="reset" class="secundario">Borrar</button>
+                                </p>
+                            </fieldset>
+                            <output id="mates-03"></output>
+                        </form>
+                    </section>
+                    <section class="problema">
+                        <h4>4. Longitud circunferencia</h4>
+                        <p class="formula">L = 2π · r</p>
+                        <p class="usa">Usa <code>potencia</code>, <code>multiplicar</code> y la constante <code>PI</code>.</p>
+                        <form id="formCircunferencia">
+                            <fieldset>
+                                <legend>Datos</legend>
+                                <ul class="campo">
+                                    <li>
+                                        <label for="radioCircunferencia">Radio</label>
+                                        <input type="number" id="radioCircunferencia" name="radioCircunferencia" min="1" step="any" required="" inputmode="decimal" />
+                                    </li>
+                                </ul>
+                            </fieldset>
+                            <p class="botones">
+                                <button type="submit">Calcular circunferencia</button>
+                                <button type="reset" class="secundario">Borrar</button>
+                            </p>
+                            <output id="mates-04" role="status"></output>
+                        </form>
+                    </section>
+                    <section class="problema">
+                        <h4>5. Interés compuesto</h4>
+
+                        <p class="formula">
+                            A = P · (1 + r)
+                            <sup>t</sup>
+                        </p>
+
+                        <p class="usa">
+                            Usa
+                            <code>sumar</code>
+                            ,
+                            <code>potencia</code>
+                            y
+                            <code>multiplicar</code>
+                            .
+                        </p>
+
+                        <form id="formInteresCompuesto" class="form">
+                            <ul class="campo">
+                                <li>
+                                    <label for="capitalInicial">Capital inicial (P)</label>
+
+                                    <input type="number" id="capitalInicial" name="capitalInicial" min="0" step="any" required placeholder="Capital inicial" />
+                                </li>
+
+                                <li>
+                                    <label for="tipoInteres">Tipo de interés (r)</label>
+
+                                    <input type="number" id="tipoInteres" name="tipoInteres" min="0" step="any" required placeholder="Ejemplo: 0.05" />
+                                </li>
+
+                                <li>
+                                    <label for="tiempo">Tiempo en años (t)</label>
+
+                                    <input type="number" id="tiempo" name="tiempo" min="0" step="1" required placeholder="Número de años" />
+                                </li>
+                            </ul>
+
+                            <p class="botones">
+                                <button type="submit">Calcular interés</button>
+
+                                <button type="reset" class="secundario">Borrar</button>
+                            </p>
+
+                            <output id="mates-05" role="status"></output>
+                        </form>
+                    </section>
+                    <section class="problema">
+                        <h4>1.- Generador de nombre de usuario</h4>
+                        <p class="usa">Usa <code>trim</code>, <code>charAt</code>, <code>toUpperCase</code>, <code>toLowerCase</code>, <code>replaceAll</code> y <code>length</code>.</p>
+                        <form id="formUsuario" class="form">
+                            <ul class="campo">
+                                <li>
+                                    <label for="usuarioNombre">Nombre</label>
+                                    <input type="text" id="usuarioNombre" name="usuarioNombre" placeholder="Tu nombre" required />
+                                </li>
+                                <li>
+                                    <label for="usuarioApellido">Primer apellido</label>
+                                    <input type="text" id="usuarioApellido" name="usuarioApellido" placeholder="Tu primer apellido" required />
+                                </li>
+                            </ul>
+                            <p class="botones">
+                                <button type="submit">Generar usuario</button>
+                                <button type="reset" class="secundario">Borrar</button>
+                            </p>
+                            <output id="strings-01" role="status"></output>
+                        </form>
+                    </section>
+
+                    <!-- Ajusta la ruta a tu proyecto -->
+                    <!-- <script type="module" src="./ejercicios/strings.js"></script> -->
+                </article>
+            </section>
+        </main>
+
+        <footer id="footer"></footer>
+    </body>
+    <script type="module">
+        async function includeHTML(selector, url) {
+            const response = await fetch(url);
+
+            if (!response.ok) {
+                throw new Error(`Error cargando ${url}: ${response.status}`);
+            }
+
+            document.querySelector(selector).innerHTML = await response.text();
+        }
+
+        await Promise.all([includeHTML("#header", "../../layouts/header.html"), includeHTML("#menu", "../../layouts/menu.html"), includeHTML("#footer", "../../layouts/footer.html")]);
+    </script>
+</html>
