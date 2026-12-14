@@ -21,6 +21,8 @@
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
+        <!-- Fuente de píxeles para marioValidaciones -->
+        <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
 
         <!-- Ruta a nuestras hojas de estilos -->
         <link rel="stylesheet" href="../../assets/css/visibilidad.css" />
@@ -32,6 +34,8 @@
         <link rel="stylesheet" href="../../assets/css/formularios.css" />
         <link rel="stylesheet" href="../../assets/css/footer.css" />
         <link rel="stylesheet" href="../../assets/css/estilos.css" />
+        <!-- marioValidaciones: juego retro paralelo a la validación (opcional) -->
+        <link rel="stylesheet" href="../../assets/css/marioValidaciones.css" />
 
         <!-- Título de la pestaña del navegador -->
         <title>Validación de Formularios | UF1306</title>
@@ -81,7 +85,7 @@
                                 <ul>
                                     <li>
                                         <label for="telefono">Teléfono</label>
-                                        <input type="tel" name="telefono" id="telefono" class="validar-telefono" autocomplete="tel" maxlength="9" required />
+                                        <input type="tel" name="telefono" id="telefono" class="validar-telefono" autocomplete="tel" minlength="9" maxlength="9" required />
                                     </li>
                                     <li>
                                         <label for="email">Correo electrónico</label>
@@ -93,7 +97,7 @@
                                     </li>
                                     <li>
                                         <label for="cp">Código postal</label>
-                                        <input type="text" name="cp" id="cp" class="validar-cp" autocomplete="postal-code" inputmode="numeric" maxlength="5" required />
+                                        <input type="text" name="cp" id="cp" class="validar-cp" autocomplete="postal-code" inputmode="numeric" minlength="5" maxlength="5" required />
                                     </li>
                                     <li>
                                         <label for="provincia">Provincia</label>
@@ -289,6 +293,8 @@
         </main>
         <footer id="footer"></footer>
         <script type="module" src="../../assets/js/includes.html.js"></script>
-        <script type="module" src="../../assets/js/formularios/prueba.js"></script>
+        <script type="module" src="../../assets/js/formularios/inscripcion.js"></script>
+        <!-- marioValidaciones: borrando esta línea, el juego desaparece -->
+        <script type="module" src="../../assets/js/formularios/marioValidaciones/marioValidaciones.js"></script>
     </body>
 </html>
