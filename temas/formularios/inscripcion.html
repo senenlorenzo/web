@@ -71,7 +71,7 @@
                                     </li>
                                     <li>
                                         <label for="dni">DNI o NIE</label>
-                                        <input type="text" name="dni" id="dni" class="validar-dni" maxlength="9" placeholder="12345678Z" required />
+                                        <input type="text" name="dni" id="dni" class="validar-dni" minlength="9" maxlength="9" pattern="[0-9]{8}[A-Za-z]|[XYZxyz][0-9]{7}[A-Za-z]" title="DNI: 8 números y una letra. NIE: X, Y o Z, 7 números y una letra" placeholder="12345678Z" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="ayuda-dni" required />
                                     </li>
                                     <li>
                                         <label for="fecha-nacimiento">Fecha de nacimiento</label>
@@ -169,7 +169,7 @@
                                     </li>
                                     <li>
                                         <label for="password2">Repetir contraseña</label>
-                                        <input type="password" name="password2" id="password2" class="validar-igual" data-igual="password" autocomplete="new-password" required />
+                                        <input type="password" name="password2" id="password2" class="validar-password validar-igual" data-igual="password" autocomplete="new-password" required />
                                     </li>
                                 </ul>
                             </fieldset>
@@ -230,14 +230,14 @@
                             </fieldset>
                             <fieldset>
                                 <legend>¿En qué modalidad quieres realizar el curso?</legend>
-                                <p class="info">La teleformación requiere nivel intermedio o avanzado.</p>
                                 <label for="modalidad">Modalidad</label>
-                                <select name="modalidad" id="modalidad" class="validar-select validar-modalidad" required>
+                                <select name="modalidad" id="modalidad" class="validar-select validar-modalidad" aria-describedby="ayuda-modalidad" required>
                                     <option value="">-- Seleccione una opción --</option>
-                                    <option value="1" selected>Presencial</option>
+                                    <option value="1">Presencial</option>
                                     <option value="2">Semipresencial</option>
                                     <option value="3">Teleformación</option>
                                 </select>
+                                <p id="ayuda-modalidad" class="info">Elige antes tu nivel de conocimientos. Con nivel avanzado no hay teleformación.</p>
                             </fieldset>
                             <fieldset>
                                 <legend>¿Cómo has conocido el curso?</legend>

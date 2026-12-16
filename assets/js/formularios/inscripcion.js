@@ -43,6 +43,8 @@ import { validarEmail } from "./validar/validarEmail.js";
 import { validarIgual } from "./validar/validarIgual.js";
 import { validarPassword } from "./validar/validarPassword.js";
 import { leer, estaVacio } from "./validar/utils.js";
+import { validarDni } from "./validar/validarDni.js";
+import { validarModalidad } from "./validar/validarModalidad.js";
 
 // ─────────────────────────────────────────────────────────────
 //      --- Constantes y variables del script ---
@@ -66,6 +68,8 @@ const VALIDACIONES = [
     { clase: ".validar-email", validar: validarEmail }, // #email, #email2
     { clase: ".validar-igual", validar: validarIgual }, // #email2, #password2
     { clase: ".validar-password", validar: validarPassword }, //#password, #password2
+    { clase: ".validar-dni", validar: validarDni }, // #email2, #password2
+    { clase: "validar-modalidad", validar: validarModalidad },
 ];
 
 /**
