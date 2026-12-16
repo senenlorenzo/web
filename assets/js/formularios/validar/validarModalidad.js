@@ -1,7 +1,7 @@
 import { estaVacio } from "./utils.js";
-export const NIVEL_AVANZADO = "2";
-export const MODALIDAD_TELEFORMACION = "3";
-export function leerNivel(formulario) {
+const NIVEL_AVANZADO = "2";
+const MODALIDAD_TELEFORMACION = "3";
+function leerNivel(formulario) {
     console.log(formulario);
     const marcado = formulario.querySelector(`input[name="nivel"]:checked`);
     console.log(marcado);

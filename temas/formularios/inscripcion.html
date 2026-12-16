@@ -35,7 +35,7 @@
         <link rel="stylesheet" href="../../assets/css/footer.css" />
         <link rel="stylesheet" href="../../assets/css/estilos.css" />
         <!-- marioValidaciones: juego retro paralelo a la validación (opcional) -->
-        <link rel="stylesheet" href="../../assets/css/marioValidaciones.css" />
+        <!-- <link rel="stylesheet" href="../../assets/css/marioValidaciones.css" /> -->
 
         <!-- Título de la pestaña del navegador -->
         <title>Validación de Formularios | UF1306</title>
@@ -203,7 +203,7 @@
                                     </li>
                                 </ul>
                             </fieldset>
-                            <fieldset id="temas" class="validar-casillas">
+                            <fieldset id="temas" class="validar-casillas" aria-describedby="ayuda-temas" data-required>
                                 <legend>¿Qué temas te interesan?</legend>
                                 <ul>
                                     <li>
@@ -227,6 +227,7 @@
                                         <label for="interes-5">Marketing Digital</label>
                                     </li>
                                 </ul>
+                                <p id="ayuda-temas" class="info">Marca al menos un tema.</p>
                             </fieldset>
                             <fieldset>
                                 <legend>¿En qué modalidad quieres realizar el curso?</legend>
@@ -295,6 +296,6 @@
         <script type="module" src="../../assets/js/includes.html.js"></script>
         <script type="module" src="../../assets/js/formularios/inscripcion.js"></script>
         <!-- marioValidaciones: borrando esta línea, el juego desaparece -->
-        <script type="module" src="../../assets/js/formularios/marioValidaciones/marioValidaciones.js"></script>
+        <!-- <script type="module" src="../../assets/js/formularios/marioValidaciones/marioValidaciones.js"></script> -->
     </body>
 </html>

@@ -329,3 +329,10 @@ export function separarDni(texto) {
 export function calcularLetraDni(numero) {
     return LETRAS_DNI[numero % 23];
 }
+export function estaSinRellenar(campo) {
+    if (campo.matches("fieldset")) {
+        return campo.querySelector("input:checked") === null;
+    }
+
+    return estaVacio(leer(campo)) && !campo.validity.badInput;
+}
