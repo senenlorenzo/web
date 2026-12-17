@@ -24,6 +24,8 @@
     --color-a: #530502;
     --color-a--hover: #270a1e;
 
+    --noscript-img-3: url(../img/mapa.png);
+
     --portada-animacion: url(../img/59s6vt7zn6vg1.gif);
     --portada--origin: url(../img/banner-origin.webp);
     --portada--large: url("../img/banner-larger.webp");
