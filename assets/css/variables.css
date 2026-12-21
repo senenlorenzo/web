@@ -85,6 +85,12 @@
     --carrousel-5--full: url("https://pixfill.dev/1920x1280/11c09d/ffffff");
     --ratio-carrousel: 3/2;
 
+    --portada-contacto--thumb: url(../img/contact_1920-thumb.webp);
+    --portada-contacto--medium: url(../img/contact_1920-medium.webp);
+    --portada-contacto--medium-large: url(../img/contact_1920-medium-large.webp);
+    --portada-contacto--large: url(../img/contact_1920-large.webp);
+    --portada-contacto--full: url(../img/contact_1920-origin.webp);
+
     --bg-footer: black;
     --color-a-footer: white;
 
