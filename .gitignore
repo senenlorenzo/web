@@ -1,3 +1,6 @@
 .vscode/
 dist/
 node_modules/
+package.json
+
+assets/img/originals/
